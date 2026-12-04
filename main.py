@@ -1,5 +1,18 @@
 print("=== GESTION DES TACHES ===")
 taches = []
+def supprimer_tache():
+    afficher_taches()
+
+    numero = int(input("Numéro de la tâche à supprimer : ")) - 1
+
+    if 0 <= numero < len(tasks):
+        confirmation = input("Confirmer (o/n) ? ")
+
+        if confirmation.lower() == "o":
+            tasks.pop(numero)
+            print("Tâche supprimée.")
+    else:
+        print("Numéro invalide.")
 while True:
     print("\n1. ajouter une tache ")
     print("2. afficher les taches")
